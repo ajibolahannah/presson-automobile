@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- <meta http-equiv="refresh" content="3"> -->
+     <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Rashi+Hebrew:wght@100..900&display=swap" rel="stylesheet">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style2.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="navbar-container">
+            <a href="./index.html" class="presson" alt="logo"><img src="./Untitled design (3).png" alt=""></a>
+            <button class="navbar-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+            <ul class="navbar-menu">
+                <li class="allli"><a href="#">Home</a></li>
+                <li class="allli"><a href="#">Services</a></li>
+                <li class="allli"><a href="#">Signup</a></li>
+            </ul>
+        </div>
+    </nav>
+    <section class="herosection">
+     <div class="herostack">
+        <video autoplay muted loop playsinline poster="placeholder_image.jpg" id="video-background"   >
+           <source src="./Video Project 6.mp4" type="video/mp4">
+        </video>
+        <div class="text">
+             <h1> The Ultimate Automotive Experience</h1>
+             <h4>Premium vehicle sales meet world-class styling. Whether you're buying your first car or upgrading, we set the standard for excellence on the road.</h4>
+             <div class="buttons">
+                <button class="browse">Browse Inventory </button>
+             </div>
+        </div>
+     </div>
+
+    </section>
+    
+   <section class="body">
+   <div class="fettext">
+     <h2>Featured Vehicles</h2>
+    <h4>Discover some of the finest cars available at Presson Autos. Quality, performance, and style in every ride.</h4>
+   </div>
+    <div class="cart1">
+        <img src="./cart 1 image.jpg" alt="img" class="car1">
+        <p>2021 BMW 4 Series Coupe</p>
+        <p></p>
+    </div>
+   </section>
+</body>
+<script>
+    const navbarToggle = document.querySelector('.navbar-toggle')
+    const navbarMenu = document.querySelector('.navbar-menu')
+
+    navbarToggle.addEventListener('click', () => {
+        navbarToggle.classList.toggle('active')
+        navbarMenu.classList.toggle('active')
+
+    })
+</script>
+</html>
